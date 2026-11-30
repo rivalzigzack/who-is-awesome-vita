@@ -1,0 +1,13 @@
+local-bundle/
+dist/
+__pycache__/
+*.apk
+*.vpk
+*.droid
+*.bsdiff
+*.log
+*.psp2dmp
+.venv/
+build/
+*.spec
+*.exe
